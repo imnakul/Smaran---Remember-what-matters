@@ -40,7 +40,7 @@ export const BRAND = {
  * Outbound links. Android builds ship as an APK on GitHub Releases until a
  * Play Store listing exists; `releases/latest` always resolves to the newest one.
  */
-const REPO_URL = 'https://github.com/imnakul/smaran---Remember-what-matters';
+const REPO_URL = 'https://github.com/imnakul/Smaran---Remember-what-matters';
 
 export const LINKS = {
   apk: `${REPO_URL}/releases/latest`,
