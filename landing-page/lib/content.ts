@@ -37,16 +37,14 @@ export const BRAND = {
 } as const;
 
 /**
- * Outbound links.
- *
- * TODO: Replace the placeholder store and repository URLs before going live.
- * They are intentionally obvious rather than plausible-looking so a forgotten
- * one fails loudly in review instead of shipping as a dead link.
+ * Outbound links. Android builds ship as an APK on GitHub Releases until a
+ * Play Store listing exists; `releases/latest` always resolves to the newest one.
  */
+const REPO_URL = 'https://github.com/imnakul/smaran---Remember-what-matters';
+
 export const LINKS = {
-  playStore: '#download',
-  apk: '#download',
-  github: 'https://github.com/imnakul/remember',
+  apk: `${REPO_URL}/releases/latest`,
+  github: REPO_URL,
 } as const;
 
 /* -------------------------------------------------------------------------- */

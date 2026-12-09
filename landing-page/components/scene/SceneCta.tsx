@@ -53,7 +53,7 @@ export function SceneCta(): React.JSX.Element {
 
           <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
             <a
-              href={LINKS.playStore}
+              href={LINKS.apk}
               className={`${CTA_BASE} btn-sheen border border-transparent bg-[var(--scene-ink)] px-7 text-[#0d1410] shadow-[0_18px_40px_-18px_rgba(0,0,0,0.9),inset_0_1px_0_rgba(255,255,255,0.9)] hover:-translate-y-0.5`}
             >
               <Download

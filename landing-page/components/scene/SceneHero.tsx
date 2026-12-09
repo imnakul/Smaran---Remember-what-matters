@@ -111,7 +111,7 @@ export function SceneHero(): React.JSX.Element {
 
           <motion.div {...rise(0.24)} className="mt-9 flex flex-wrap items-center gap-3">
             <a
-              href={LINKS.playStore}
+              href={LINKS.apk}
               className={`${CTA_BASE} btn-sheen border border-transparent bg-[var(--scene-ink)] px-6 text-[#0d1410] shadow-[0_18px_40px_-18px_rgba(0,0,0,0.9),inset_0_1px_0_rgba(255,255,255,0.9)] hover:-translate-y-0.5`}
             >
               <Download
