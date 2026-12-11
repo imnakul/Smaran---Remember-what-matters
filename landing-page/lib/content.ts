@@ -33,7 +33,7 @@ import {
 export const BRAND = {
   name: 'Smaran',
   tagline: 'Remember what matters, not what is due.',
-  version: '1.2.0',
+  version: '1.3.0',
 } as const;
 
 /**
@@ -41,6 +41,9 @@ export const BRAND = {
  * Play Store listing exists; `releases/latest` always resolves to the newest one.
  */
 const REPO_URL = 'https://github.com/imnakul/Smaran---Remember-what-matters';
+
+/** The deployed landing page; canonical URLs, the sitemap and share cards resolve against it. */
+export const SITE_URL = 'https://smaran.nakulsrivastava.com';
 
 export const LINKS = {
   apk: `${REPO_URL}/releases/latest`,
