@@ -1,0 +1,17 @@
+# Smaran
+
+> Smaran is a free, open-source Android app for everything worth remembering: reminders, learnings, blessings, sayings and things to try, each in its own collection and brought back when it matters. Private and offline by default, with optional two-way Notion sync. MIT licensed.
+
+- Website: https://smaran.nakulsrivastava.com
+- Download (Android APK, latest release): https://github.com/imnakul/Smaran---Remember-what-matters/releases/latest
+- Source code: https://github.com/imnakul/Smaran---Remember-what-matters
+- Author: Nakul Srivastava (https://github.com/imnakul)
+
+## Key facts
+
+- Platform: Android today; iOS is on the roadmap (built with Expo).
+- Price: free. No account, no sign-up, no server of its own.
+- Data: stored on the phone; if Notion sync is turned on, a copy also lives in the user's own Notion databases.
+- Collections: Remember, Learnings, Blessings, Sayings, Try Doing.
+- Features: works fully offline, PIN lock, privacy screen guard, daily reminder, share sheet capture, streaks, focus mode, JSON backup.
+- Name: "Smaran" is Sanskrit for remembrance.

@@ -2,7 +2,8 @@ import type { Metadata, Viewport } from 'next';
 import { Lora, Plus_Jakarta_Sans, Caveat, Space_Grotesk } from 'next/font/google';
 import type { ReactNode } from 'react';
 
-import { BRAND } from '@/lib/content';
+import { JsonLd } from '@/components/seo/JsonLd';
+import { BRAND, SITE_URL } from '@/lib/content';
 
 import './globals.css';
 
@@ -43,8 +44,8 @@ const DESCRIPTION =
   'Smaran is the app for everything worth remembering: reminders, learnings, blessings and sayings, each in its own collection and brought back when it matters. Private, offline, free, with two-way Notion sync.';
 
 export const metadata: Metadata = {
-  // TODO: point this at the real domain once the site is deployed.
-  metadataBase: new URL('https://smaran.app'),
+  metadataBase: new URL(SITE_URL),
+  alternates: { canonical: '/' },
   title: {
     default: `${BRAND.name} — ${BRAND.tagline}`,
     template: `%s — ${BRAND.name}`,
@@ -93,7 +94,10 @@ export default function RootLayout({ children }: RootLayoutProps): React.JSX.Ele
       className={`${lora.variable} ${jakarta.variable} ${caveat.variable} ${spaceGrotesk.variable}`}
     >
       {/* The scene's own dark ground, so overscroll and first paint never flash white. */}
-      <body className="min-h-dvh bg-[#070b09] text-ink antialiased">{children}</body>
+      <body className="min-h-dvh bg-[#070b09] text-ink antialiased">
+        <JsonLd />
+        {children}
+      </body>
     </html>
   );
 }
